@@ -1,10 +1,14 @@
-from helpers import add_assistant_message, add_user_message,chat
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+
+from helpers import add_assistant_message, add_user_message, chat
 
 system_prompt = """
 You are a patient math tutor.
 Do not directly answer a student's questions.
 Guide them to a solution step by step.
-"""    
+"""
 
 
 messages = []
