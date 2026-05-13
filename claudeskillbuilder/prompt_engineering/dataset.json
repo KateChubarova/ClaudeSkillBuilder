@@ -1,0 +1,50 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "180 cm",
+      "weight": "72 kg",
+      "goal": "Marathon training - high-endurance performance with carbohydrate loading",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals plus snacks for one full day",
+      "Emphasizes carbohydrate-rich foods (55-65% of calories) for sustained energy and endurance fuel",
+      "Achieves approximately 3,000-3,500 total daily calories appropriate for marathon training",
+      "Includes easily digestible, energy-dense foods suitable for an athlete's high caloric needs"
+    ],
+    "task_description": "Write a compact, cocinse 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring high caloric intake and carbohydrate loading, ensuring the meal plan emphasizes energy density and sustained fuel"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "85 kg",
+      "goal": "muscle recovery and strength gains from weightlifting training",
+      "restrictions": "none"
+    },
+    "solution_criteria": [
+      "Meal plan is compact and covers exactly one day with clear meals",
+      "Protein is distributed across all meals with minimum 25g per meal for optimal muscle synthesis",
+      "Total daily macronutrient ratios support strength sport: approximately 30% protein, 40% carbohydrates, 30% fat",
+      "Includes specific food items and approximate portions for practical implementation"
+    ],
+    "task_description": "Write a compact, cocinse 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power sport athlete (weightlifter) with specific macronutrient ratios needed for muscle recovery, validating adequate protein distribution across meals"
+  },
+  {
+    "prompt_inputs": {
+      "height": "160 cm",
+      "weight": "48 kg",
+      "goal": "Maintain lean body composition while optimizing performance and recovery for competitive gymnastics",
+      "restrictions": "Vegetarian, no nuts due to allergy"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 4 meals/snacks distributed throughout the day",
+      "Total daily calories appropriate for maintaining 48kg at moderate-to-high activity level (approximately 1800-2000 kcal)",
+      "Each meal prioritizes protein density (15-25g per meal) to support muscle recovery without excess calories",
+      "All meals are vegetarian and nut-free, with no allergenic ingredients"
+    ],
+    "task_description": "Write a compact, cocinse 1 day meal plan for a single athlete",
+    "scenario": "Testing with a weight-sensitive athlete (gymnast or dancer) requiring nutrient density within strict caloric constraints, confirming the plan balances performance nutrition with lean body composition goals"
+  }
+]
