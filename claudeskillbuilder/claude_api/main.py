@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+
 from helpers import add_assistant_message, add_user_message, chat
 
 
@@ -5,7 +9,7 @@ system_prompt = """
 You are a patient math tutor.
 Do not directly answer a student's questions.
 Guide them to a solution step by step.
-"""  
+"""
 
 
 # Start with an empty message list
@@ -29,29 +33,3 @@ add_user_message(messages, "Write another sentence")
 final_answer = chat(messages)
 
 print(final_answer)
-
-# message = client.messages.create(
-#     model=model,
-#     max_tokens=1000,
-#     messages=[
-#         {
-#             "role": "user",
-#             "content": "What is quantum computing? Answer in one sentence"
-#         }
-#     ]
-# )
-
-# print(message.content[0].text)
-
-# message = client.messages.create(
-#     model=model,
-#     max_tokens=1000,
-#     messages=[
-#         {
-#             "role": "user",
-#             "content": "Write another sentence"
-#         }
-#     ]
-# )
-
-# print(message.content[0].text)

@@ -1,3 +1,7 @@
+import sys
+import os
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+
 from helpers import add_user_message
 from model import model, client
 
@@ -5,16 +9,6 @@ from model import model, client
 messages = []
 
 add_user_message(messages, "Write 1 sentence description of a fake database")
-
-# stream = client.messages.create(
-#     model=model,
-#     max_tokens=1000,
-#     messages=messages,
-#     stream=True
-# )
-
-# for event in stream:
-#     print(event)
 
 with client.messages.stream(
     model=model,

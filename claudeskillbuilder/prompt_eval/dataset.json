@@ -1,0 +1,11 @@
+[
+  {
+    "task": "Write a Python function that takes an AWS S3 bucket name and a prefix string as arguments and returns a list of all object keys in that bucket matching the given prefix using boto3."
+  },
+  {
+    "task": "Write a JSON object representing an AWS IAM policy that allows read-only access (GetObject and ListBucket) to a specific S3 bucket named 'my-company-data'."
+  },
+  {
+    "task": "Write a regular expression that matches a valid AWS ARN (Amazon Resource Name), capturing the partition, service, region, account ID, and resource components as named groups."
+  }
+]

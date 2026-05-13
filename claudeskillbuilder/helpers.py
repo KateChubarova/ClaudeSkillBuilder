@@ -1,3 +1,5 @@
+import time
+from anthropic import APIStatusError
 from model import model, client
 
 def add_user_message(messages, text):
@@ -17,9 +19,16 @@ def chat(messages, stop_sequences=None, system=None, temperature=1.0):
     }
     if stop_sequences:
         params["stop_sequences"] = stop_sequences
-
     if system:
         params["system"] = system
-    
-    message = client.messages.create(**params)
-    return message.content[0].text      
+
+    for attempt in range(5):
+        try:
+            message = client.messages.create(**params)
+            return message.content[0].text
+        except APIStatusError as e:
+            if e.status_code != 529 or attempt == 4:
+                raise
+            wait = 10 * (attempt + 1)
+            print(f"API overloaded, retrying in {wait}s...")
+            time.sleep(wait)
